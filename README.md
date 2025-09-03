@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Cris👋
 
-<!--
-**Cris-2al/Cris-2al** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy una desarrolladora en formación apasionada por la tecnología, la programación y el aprendizaje constante.
 
-Here are some ideas to get you started:
+### 🌱 Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Actualmente estoy aprendiendo **JavaScript, React, Next.js**
+- 💻 He trabajado en proyectos de **mapas interactivos, visualización de datos y sitios web responsivos.**
+- 👩‍💻 Mi meta es crecer como **Ingeniera en Sistemas Computacionales** y aportar en proyectos que generen impacto positivo.
+- 🎮 En mi tiempo libre disfruto de los videojuegos, leer y explorar nuevas ideas creativas.
+
+✨ “El conocimiento se construye paso a paso, y cada línea de código me acerca más a mi meta.”
+
+
